@@ -1,16 +1,62 @@
-## Hi there 👋
+👋 Hi, I'm Anjali Daksh
 
-<!--
-**anjali-devcodes/anjali-devcodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Tester | Frontend Developer | Web Developer
 
-Here are some ideas to get you started:
+------------------------------------
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 About Me
+
+- Computer Science Graduate
+- Passionate about Software Testing & Web Development
+- Currently building DietBite
+- Learning Python, QA, and AI
+- Open to Entry-Level Opportunities
+
+------------------------------------
+
+🛠 Tech Stack
+
+HTML
+CSS
+JavaScript
+React
+FastAPI
+Python
+PostgreSQL
+Git
+GitHub
+
+------------------------------------
+
+🚀 Featured Projects
+
+🥗 DietBite
+Indian Nutrition Intelligence Platform
+
+✔ Authentication
+✔ Patient Management
+✔ Meal Planner
+✔ Nutrient Calculator
+✔ Admin Dashboard
+
+(Project Image)
+
+------------------------------------
+
+📊 GitHub Stats
+
+Contribution Graph
+
+Top Languages
+
+GitHub Stats
+
+------------------------------------
+
+📫 Connect
+
+LinkedIn
+
+Email
+
+Portfolio
